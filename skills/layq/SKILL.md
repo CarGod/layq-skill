@@ -9,7 +9,7 @@ metadata:
 # LayQ
 
 LayQ origin: https://layq.dev
-LayQ skill version: 581279c78b9d
+LayQ skill version: 55b67e32d8df
 
 ## First, every time
 
@@ -21,8 +21,8 @@ LayQ skill version: 581279c78b9d
 
 This skill is the order of work; every answer comes from the LayQ MCP server, checked against the account's plan.
 
-- **LayQ MCP server connected** (`ORIGIN/mcp`; tools `options`, `plan`, `starter`, `search`, `component`, `rules`, `account`): always call its tools.
-- **Only when those tools are not available**, use the tool file: download `ORIGIN/skill/layq.mjs` into a temporary directory, fresh each time, verify its sha256 before running (`shasum -a 256 layq.mjs` must equal `5a1938b6ef36e6af670f7f9b76b7f5f5b1a6db6fcebac34e1b37a78ac722c904`; abort and update `SKILL.md` on mismatch), and run it with Node 24.14 or later. It imports only Node built-ins. Always pass `--origin ORIGIN` to remote commands. Same names: `whoami`, `options`, `plan`, `start`, `rules`, plus local `audit`, `dom-audit`, `extract-brand` and `profile`; components and blocks from `/registry/controls.json`, `/registry/blocks.json` and "How to install something" in `/llms.txt`.
+- **LayQ MCP server connected** (`ORIGIN/mcp`; tools `options`, `plan`, `starter`, `search`, `component`, `rules`, `diagram`, `account`): always call its tools.
+- **Only when those tools are not available**, use the tool file: download `ORIGIN/skill/layq.mjs` into a temporary directory, fresh each time, verify its sha256 before running (`shasum -a 256 layq.mjs` must equal `deec4b30200c702fef2cfeb2013b4b0b040dfb87815e2963584f27f550129626`; abort and update `SKILL.md` on mismatch), and run it with Node 24.14 or later. It imports only Node built-ins. Always pass `--origin ORIGIN` to remote commands. Same names: `whoami`, `options`, `plan`, `start`, `rules`, plus local `audit`, `dom-audit`, `extract-brand` and `profile`; components and blocks from `/registry/controls.json`, `/registry/blocks.json` and "How to install something" in `/llms.txt`.
 - Tools and files are in English. Talk to the user in their own language.
 
 ## Signing in
@@ -89,6 +89,7 @@ While writing any screen, read the spec for the area first and follow it:
 - `specs/design.md`: product, layout, colour, shape and size, charts, writing (words on screen) and data formats (dates, numbers, money; use the `specs/format.js` helper from `plan`).
 - `specs/interaction.md`: feedback, destructive actions, waiting, forms, lists and tables, page patterns, keyboard. `specs/motion.md`: durations and easing. `specs/tech.md`: stack and definition of done.
 - Build the page frame from `specs/layout.css` when it is there.
+- For architecture, flow, or comparison diagrams (Pro/Ultra; max 9 nodes, 12 edges), describe intent via `diagram`, save `diagrams/<id>.json` and generated files verbatim, wrap with free `controls-media-diagram-frame`, and name >=1 rendered defect or verification item in **check**. Never hand-edit SVG coordinates.
 - A decision the specs do not cover: stop, ask the user, then add the answer to the spec.
 
 ### check
