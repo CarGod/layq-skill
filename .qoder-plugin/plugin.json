@@ -1,0 +1,23 @@
+{
+  "name": "layq",
+  "description": "Design-first product UI workflow for coding agents: settle layout, design tokens, colour, interaction rules and motion as spec files, install React components and blocks as source, and run accessibility, DOM geometry and anti-slop UI review audits.",
+  "version": "0.1.0",
+  "author": {
+    "name": "LayQ",
+    "url": "https://layq.dev"
+  },
+  "homepage": "https://layq.dev",
+  "repository": "https://github.com/CarGod/layq-skill",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "ui-components",
+    "accessibility",
+    "anti-slop",
+    "nextjs",
+    "react",
+    "mcp"
+  ],
+  "skills": "./skills/"
+}

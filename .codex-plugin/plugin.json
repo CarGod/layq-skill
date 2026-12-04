@@ -1,0 +1,43 @@
+{
+  "name": "layq",
+  "description": "Design-first product UI workflow for coding agents: settle layout, design tokens, colour, interaction rules and motion as spec files, install React components and blocks as source, and run accessibility, DOM geometry and anti-slop UI review audits.",
+  "version": "0.1.0",
+  "author": {
+    "name": "LayQ",
+    "url": "https://layq.dev"
+  },
+  "homepage": "https://layq.dev",
+  "repository": "https://github.com/CarGod/layq-skill",
+  "license": "MIT",
+  "keywords": [
+    "design-system",
+    "design-tokens",
+    "ui-components",
+    "accessibility",
+    "anti-slop",
+    "nextjs",
+    "react",
+    "mcp"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "LayQ",
+    "shortDescription": "Design-first specs, tokens, components, and UI audits",
+    "longDescription": "LayQ gives coding agents a design-first workflow: settle product type, layout, design tokens, colour, interaction rules, and motion as spec files before writing code, install React components and blocks from the registry as source, and run three-stage accessibility, DOM geometry, and anti-slop UI review audits.",
+    "developerName": "LayQ",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://layq.dev",
+    "supportURL": "https://github.com/CarGod/layq-skill/issues",
+    "termsOfServiceURL": "https://layq.dev/en/terms/",
+    "defaultPrompt": [
+      "Plan a dashboard app with LayQ.",
+      "Set up design tokens and specs for this project.",
+      "Run a LayQ UI review audit on the current screen."
+    ],
+    "brandColor": "#171717"
+  }
+}

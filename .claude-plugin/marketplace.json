@@ -1,0 +1,15 @@
+{
+  "name": "layq",
+  "metadata": {
+    "description": "Design-first product UI workflow for coding agents: settle layout, design tokens, colour, interaction rules and motion as spec files, install React components and blocks as source, and run accessibility, DOM geometry and anti-slop UI review audits."
+  },
+  "owner": {
+    "name": "LayQ"
+  },
+  "plugins": [
+    {
+      "name": "layq",
+      "source": "./"
+    }
+  ]
+}

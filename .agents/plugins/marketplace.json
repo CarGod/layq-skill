@@ -1,0 +1,20 @@
+{
+  "name": "layq",
+  "interface": {
+    "displayName": "LayQ"
+  },
+  "plugins": [
+    {
+      "name": "layq",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "layq": {
+      "type": "http",
+      "url": "https://layq.dev/mcp"
+    }
+  }
+}
